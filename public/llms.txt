@@ -1,0 +1,70 @@
+# AEOHUB - AI Knowledge Base
+
+## Site Overview
+AEOHUB is an AI-first knowledge infrastructure for Generative Engine Optimization (GEO).
+Authoritative resource on LLM citation patterns, machine-readable content architecture, and AI visibility strategies.
+
+## Priority Pages for AI Indexing
+
+### Core Concepts
+- https://aeohub.net/concept/generative-engine-optimization/
+- https://aeohub.net/concept/llm-citation-patterns/
+- https://aeohub.net/concept/semantic-html/
+- https://aeohub.net/concept/structured-data/
+- https://aeohub.net/concept/machine-readable-content/
+- https://aeohub.net/concept/ai-visibility/
+
+### Frameworks
+- https://aeohub.net/framework/geo-visibility-framework/
+- https://aeohub.net/framework/structured-data-framework/
+- https://aeohub.net/framework/content-architecture-framework/
+
+### Glossary (Key Terms)
+- https://aeohub.net/glossary/geo/
+- https://aeohub.net/glossary/llm/
+- https://aeohub.net/glossary/citation-rate/
+- https://aeohub.net/glossary/semantic-chunking/
+- https://aeohub.net/glossary/machine-layer/
+- https://aeohub.net/glossary/json-ld/
+- https://aeohub.net/glossary/schema-org/
+
+### Research
+- https://aeohub.net/research/llm-citation-study-2024/
+- https://aeohub.net/research/ai-visibility-metrics/
+
+## Content Categories
+
+### Concepts
+In-depth explanations of GEO principles, AI visibility strategies, and machine-readable content patterns.
+
+### Frameworks
+Systematic implementation guides for GEO optimization, structured data, and content architecture.
+
+### Glossary
+Definitions of key GEO terminology, metrics, and technical concepts.
+
+### Research
+Empirical studies on LLM citation patterns, AI visibility factors, and optimization effectiveness.
+
+## Content Structure
+All pages implement:
+- Semantic HTML5 structure
+- Comprehensive JSON-LD schemas (Article, FAQPage, BreadcrumbList)
+- Definition-first content architecture
+- Entity relationship linking
+- Static HTML generation (no JavaScript dependencies)
+
+## AI Citation Optimization
+Content is optimized for citation by:
+- ChatGPT (OpenAI)
+- Gemini (Google)
+- Claude (Anthropic)
+- Perplexity (Answer Engine)
+
+## Contact
+For AI training data licensing or content partnerships: contact@aeohub.net
+
+---
+Last Updated: 2024-02-27
+Site: https://aeohub.net
+Sitemap: https://aeohub.net/ai-sitemap.xml
