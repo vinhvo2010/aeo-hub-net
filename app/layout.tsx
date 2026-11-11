@@ -1,6 +1,7 @@
 import './globals.css';
 import type { Metadata } from 'next';
 import { generateOrganizationSchema, generateWebSiteSchema } from '@/lib/schema';
+import { GoogleAnalytics } from '@/components/GoogleAnalytics';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://aeohub.net'),
@@ -82,6 +83,7 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <GoogleAnalytics />
         <header className="border-b border-gray-200 bg-white">
           <nav className="container-narrow py-6">
             <div className="flex items-center justify-between">
